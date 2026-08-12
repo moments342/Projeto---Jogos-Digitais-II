@@ -15,3 +15,28 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# AI coding assistants and agent-local state
+.agent/
+.agents/
+.codex/
+.claude/
+.cursor/
+.continue/
+.gemini/
+.roo/
+.windsurf/
+.opencode/
+.kilocode/
+.augment/
+.aider*
+AGENTS.md
+CLAUDE.md
+CODEX.md
+GEMINI.md
+.github/copilot-instructions.md
+.github/instructions/
+
+# Local scratch and runtime artifacts
+tmp/
+.runtime/
