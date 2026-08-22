@@ -1,0 +1,23 @@
+[gd_resource type="TileSet" format=3 uid="uid://qx7u3atgd63p"]
+
+[ext_resource type="Texture2D" uid="uid://tfqw8it1j855" path="res://Sprites/Cave Tileset/Brown_Tile_Terrain (16 x 16).png" id="1_jph7c"]
+[ext_resource type="Texture2D" uid="uid://o3bgqtgnksgo" path="res://Sprites/Cave Tileset/Scaffolding_and_BG_Parts (16 x 16).png" id="2_3bw5j"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yx72n"]
+texture = ExtResource("1_jph7c")
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bsny8"]
+texture = ExtResource("2_3bw5j")
+4:8/0 = 0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3, -8, -3)
+4:8/0/physics_layer_0/polygon_0/one_way = true
+4:8/0/physics_layer_0/polygon_0/one_way_margin = 2.0
+7:10/0 = 0
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_yx72n")
+sources/1 = SubResource("TileSetAtlasSource_bsny8")
