@@ -66,6 +66,8 @@ animation = &"walk"
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1586121281]
 offset = Vector2(69.615, 0)
 zoom = Vector2(1.08, 1.08)
+limit_right = 2918
+limit_bottom = 208
 position_smoothing_speed = 1.0
 drag_vertical_enabled = true
 drag_top_margin = 0.29
