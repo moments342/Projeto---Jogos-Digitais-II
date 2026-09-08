@@ -402,7 +402,7 @@ position = Vector2(2820, 166)
 next_level = "ice_land"
 
 [node name="CollisionShape2D" parent="levelEnd" index="0" unique_id=1411778162]
-position = Vector2(18.877136, -7.4185486)
+position = Vector2(17.999939, -8)
 shape = SubResource("RectangleShape2D_kvuet")
 
 [editable path="levelEnd"]
