@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bnvmxmlegqmxk"]
+
+[ext_resource type="SpriteFrames" uid="uid://bt2e3hxc1a3uu" path="res://assets/combate/zumbi_rapido.tres" id="frames"]
+[ext_resource type="Script" uid="uid://dunwu4hvr1hbv" path="res://scripts/zumbi.gd" id="script"]
+
+[sub_resource type="CapsuleShape2D" id="body"]
+radius = 18.0
+height = 56.0
+
+[sub_resource type="RectangleShape2D" id="hitbox"]
+size = Vector2(20, 44)
+
+[node name="Zumbi" type="CharacterBody2D" unique_id=1726036176]
+script = ExtResource("script")
+vida_maxima = 2
+velocidade = 110.0
+distancia_de_ataque = 38.0
+distancia_de_visao = 140.0
+animacao_de_andar = "run"
+tempo_entre_ataques = 0.6
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1347085134]
+sprite_frames = ExtResource("frames")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1880268519]
+shape = SubResource("body")
+
+[node name="AreaAtaque" type="Area2D" parent="." unique_id=462117654]
+position = Vector2(20, 0)
+collision_layer = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=576645293]
+shape = SubResource("hitbox")

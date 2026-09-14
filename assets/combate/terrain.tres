@@ -1,0 +1,18 @@
+[gd_resource type="TileSet" format=3 uid="uid://cp5tvwotpbdlg"]
+
+[ext_resource type="Texture2D" uid="uid://7iknykb0ni8t" path="res://Sprites/Seasonal Tilesets/1 - Grassland/Terrain (16 x 16).png" id="texture"]
+
+[sub_resource type="TileSetAtlasSource" id="atlas"]
+texture = ExtResource("texture")
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("atlas")

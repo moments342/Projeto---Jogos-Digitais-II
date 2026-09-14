@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bifjp14wnshg2"]
+
+[ext_resource type="SpriteFrames" uid="uid://hfdkenky14mu" path="res://assets/combate/sobrevivente.tres" id="frames"]
+[ext_resource type="Script" uid="uid://bcbgfgdyjreda" path="res://scripts/jogador.gd" id="script"]
+
+[sub_resource type="CapsuleShape2D" id="body"]
+height = 56.0
+
+[sub_resource type="RectangleShape2D" id="hitbox"]
+size = Vector2(28, 40)
+
+[node name="Jogador" type="CharacterBody2D" unique_id=592616710 groups=["player"]]
+script = ExtResource("script")
+quadro_do_golpe = 6
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=71594682]
+sprite_frames = ExtResource("frames")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=168261440]
+shape = SubResource("body")
+
+[node name="AreaGolpe" type="Area2D" parent="." unique_id=1603526081]
+position = Vector2(24, 0)
+collision_layer = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaGolpe" unique_id=534181006]
+shape = SubResource("hitbox")
